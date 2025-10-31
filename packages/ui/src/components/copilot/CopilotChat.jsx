@@ -73,7 +73,7 @@ Just describe what you need, and I'll ask questions to understand your requireme
                 const assistantMessage = {
                     id: Date.now().toString(),
                     role: 'assistant',
-                    content: response.data.message,
+                    content: response.data.content,
                     timestamp: new Date()
                 }
                 setMessages((prev) => [...prev, assistantMessage])
@@ -82,7 +82,7 @@ Just describe what you need, and I'll ask questions to understand your requireme
                 const assistantMessage = {
                     id: Date.now().toString(),
                     role: 'assistant',
-                    content: response.data.message,
+                    content: response.data.content,
                     timestamp: new Date()
                 }
                 setMessages((prev) => [...prev, assistantMessage])
@@ -92,7 +92,7 @@ Just describe what you need, and I'll ask questions to understand your requireme
                 const assistantMessage = {
                     id: Date.now().toString(),
                     role: 'assistant',
-                    content: response.data.message,
+                    content: response.data.content,
                     timestamp: new Date()
                 }
                 setMessages((prev) => [...prev, assistantMessage])
@@ -102,7 +102,7 @@ Just describe what you need, and I'll ask questions to understand your requireme
                 const assistantMessage = {
                     id: Date.now().toString(),
                     role: 'assistant',
-                    content: response.data.message,
+                    content: response.data.content,
                     timestamp: new Date()
                 }
                 setMessages((prev) => [...prev, assistantMessage])
@@ -141,7 +141,7 @@ Just describe what you need, and I'll ask questions to understand your requireme
             const top = window.screen.height / 2 - height / 2
 
             window.open(
-                response.data.oauthUrl,
+                response.data.authUrl,
                 '_blank',
                 `width=${width},height=${height},left=${left},top=${top},resizable=yes,scrollbars=yes`
             )
