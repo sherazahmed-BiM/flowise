@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pnpm:*)",
+      "Bash(node --version)",
+      "Bash(test:*)",
+      "Bash(timeout 15 bash:*)",
+      "Bash(node run start)",
+      "Bash(timeout 10 bash:*)",
+      "Bash(netstat:*)",
+      "Bash(findstr:*)",
+      "Bash(taskkill /F /PID 39756)",
+      "Bash(npx kill-port:*)",
+      "Bash(timeout 5 bash -c \"while true; do sleep 1; done\")"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
